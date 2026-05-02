@@ -1,0 +1,13 @@
+{
+  "name": "tictactoe-nakama",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "nakama-runtime": "github:heroiclabs/nakama-common#master",
+    "typescript": "^5.4.5"
+  }
+}
